@@ -3,7 +3,7 @@
 # is skipped when this file would come out identical. Delete to force.
 channel	stable
 ipa_url	https://github.com/FrizzleM/SideInstaller/releases/latest/download/SideInstaller.ipa
-ipa_size	10958767
+ipa_size	11642855
 output_base_url	https://raw.githubusercontent.com/Snlx10/SideInstaller/main/output
 inputs_sha256	448e4579241719660ef7ff30fec0adc3dc1eb2c1ab6ccca63cd8e851543181fa
 cert	Beihang-University-bhpanshare	E6A320CFFAEEC58AF00923694A1FC5409E64F20F	2026-12-03	revoked
@@ -12,6 +12,9 @@ cert	Chengdu-Railway-Bureau	0DE5549C67657D3F50E52B6796FD3A9F363397E9	2027-11-01	
 cert	China-Telecom-Corporation-Limited-XC-com-ctq-qmc-yiban-inde	34591EF5246C536DE31B53F6B542F2A451B030AD	2029-02-23	revoked
 cert	China-Telecom-Corporation-Limited-XC-com-ctq-qmc-yiban-p	34591EF5246C536DE31B53F6B542F2A451B030AD	2029-02-23	revoked
 cert	China-Telecom-Corporation-Limited-XC-com-ctq-qmc-yiban-product	34591EF5246C536DE31B53F6B542F2A451B030AD	2029-02-23	revoked
+cert	Ecolab-Inc-epid2026	1022C0BC27D6394110A6983205C2CBC6E46D1804	2029-06-28	valid
+cert	Ecolab-Inc-epiddev	1022C0BC27D6394110A6983205C2CBC6E46D1804	2029-06-28	valid
+cert	Ecolab-Inc-epidqa	1022C0BC27D6394110A6983205C2CBC6E46D1804	2029-06-28	valid
 cert	HSBC-Bank-plc	D45C911EC45A3D7DFAA026FF45583E594CF0B8CD	2028-04-29	revoked
 cert	HSBC-Bank-plc	D45C911EC45A3D7DFAA026FF45583E594CF0B8CD	2028-04-29	revoked
 cert	Jiangsu-Simcere-Pharmaceutical-Co.-Ltd-workone	121FAB5BFCF826AD1FCE426D8BEFB28B72DE32FD	2028-03-06	revoked
