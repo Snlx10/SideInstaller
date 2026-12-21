@@ -3,7 +3,7 @@
 # is skipped when this file would come out identical. Delete to force.
 channel	stable
 ipa_url	https://github.com/FrizzleM/SideInstaller/releases/latest/download/SideInstaller.ipa
-ipa_size	11996821
+ipa_size	13030842
 output_base_url	https://raw.githubusercontent.com/Snlx10/SideInstaller/main/output
 inputs_sha256	448e4579241719660ef7ff30fec0adc3dc1eb2c1ab6ccca63cd8e851543181fa
 cert	Chengdu-Railway-Bureau	0DE5549C67657D3F50E52B6796FD3A9F363397E9	2027-11-01	revoked
@@ -21,10 +21,10 @@ cert	Moving-Increasingly-Interconnected-Technology-Co.-Ltd-com.oa11	7BB04D6421B7
 cert	Moving-Increasingly-Interconnected-Technology-Co.-Ltd-comoaddw	7BB04D6421B72EB025C31FE10FB1594B0CFF7E73	2029-06-12	revoked
 cert	National-Oilwell-Varco-Inc-Carbon-LAM	20C2DE15CFFB5373DCBE44F59229D623B6FF03C1	2029-01-25	revoked
 cert	National-Oilwell-Varco-Inc-WB-Carbon	20C2DE15CFFB5373DCBE44F59229D623B6FF03C1	2029-01-25	revoked
-cert	NongHyup-Agribusiness-Group-Inc	AE93294506C99E50CE39F10008DC47D31B48DB33	2029-06-30	valid
+cert	NongHyup-Agribusiness-Group-Inc	AE93294506C99E50CE39F10008DC47D31B48DB33	2029-06-30	revoked
 cert	RAKUTEN-SECURITIES-INC.-shisankeisei-Pushnotification	7F96846A01E1A2F89FA8FCB570D9C26F36BBD899	2028-11-04	revoked
 cert	Viet-Nam-Rubber-Group-Limited-XC-iOS-demo3	F1ADB01B2CC94A68D56C65530A4BC19C43030B4D	2029-01-24	revoked
 cert	Viet-Nam-Rubber-Group-Limited-XC-iOS-demo4	F1ADB01B2CC94A68D56C65530A4BC19C43030B4D	2029-01-24	revoked
 cert	Viet-Nam-Rubber-Group-Limited-XC-iOS-demoss5	F1ADB01B2CC94A68D56C65530A4BC19C43030B4D	2029-01-24	revoked
-cert	Vietnam-Electricity	9AE016E55AF70122F4A83AC9186C2750AB202F41	2028-12-09	revoked
 cert	XL-AXIATA-PT-TBK	DAE4476E22160B0BA19D1B406E8B82D99BC00E00	2029-02-17	revoked
+cert	Yonsei-Medical-Center	BDF9E5D081536E3C9BD09189D8EC1FF062342D4E	2027-02-26	valid

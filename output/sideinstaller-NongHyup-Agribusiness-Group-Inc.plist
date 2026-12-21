@@ -19,7 +19,7 @@
         <key>bundle-identifier</key>
         <string>com.nonghyup.nheconomy.mdm</string>
         <key>bundle-version</key>
-        <string>2.4.1</string>
+        <string>2.6.0</string>
         <key>kind</key>
         <string>software</string>
         <key>title</key>
